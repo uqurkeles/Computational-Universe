@@ -1,19 +1,20 @@
 # State
 
-**Updated:** 2026-12-29
+Updated: 2026-12-29
 
 ## Current focus
-- [ ] **01 — GENESIS:** first playable 2D artificial-life ecosystem.
+GENESIS, GEN-01.3: first moving organism.
 
-## Repository status
-- Ten project concepts and their fixed names are documented.
-- Folder scaffolding and a lightweight roadmap have been created.
-- **No simulations are implemented yet.**
+## Progress
+- GEN-01.0: Python 3.14.3 virtual environment and Pygame CE 2.5.9 installed locally; import verified.
+- GEN-01.1/01.2: user implemented a window, event loop, rendering, frame cap and cleanup. Static review passed; screenshot confirms visible window. Unlimited FPS experiment showed about 833 FPS.
+- Simulation source is local; no source commit verified.
 
-## Next session
-1. Create a minimal GENESIS Python/Pygame window with organisms and food.
-2. Give each organism energy, basic motion and feeding rules.
-3. Run and inspect a functioning simulation before introducing evolution.
+## Next task
+Draw a circle, represent position and velocity, use delta time for horizontal movement and wrap at the screen edge. Compare movement at different FPS limits.
+
+## Learning
+Introduced PowerShell commands, tab completion, virtual environments, pip, execution policy, VS Code, while/for loops, Boolean state, events, initialization vs repeated execution, drawing vs presentation, FPS measurement. Practice independent implementation and delta time next.
 
 ## Working agreement
-Play first, explain the model clearly, iterate only when useful. Keep notes brief and never silently mark a planned feature as implemented.
+User writes and commits simulation code. Mentor teaches, reviews and records progress.
