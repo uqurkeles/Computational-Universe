@@ -1,0 +1,2 @@
+# Keep dependency choices inside each project as prototypes evolve.
+# Example for GENESIS: pygame and numpy, to be added with its first implementation.

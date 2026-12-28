@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+# Editors / operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Generated results
+outputs/
+results/
+*.log
